@@ -1,0 +1,6 @@
+{
+  "name": "Jadwal KRL",
+  "description": "Widget dan aplikasi jadwal KRL Commuter Line Jabodetabek dengan stasiun asal dan tujuan pilihan dari data.commute.shiorilabs.id",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

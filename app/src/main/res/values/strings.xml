@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Jadwal KRL</string>
+    <string name="widget_description">Jadwal &amp; estimasi posisi KRL Commuter Line untuk stasiun asal dan tujuan pilihanmu.</string>
+    <string name="widget_title">Jadwal KRL</string>
+    <string name="nav_schedule">Jadwal</string>
+    <string name="nav_position">Posisi</string>
+    <string name="nav_widget">Widget</string>
+    <string name="cd_swap_stations">Tukar stasiun asal dan tujuan</string>
+    <string name="cd_refresh">Muat ulang jadwal</string>
+    <string name="cd_search_station">Cari stasiun</string>
+    <string name="cd_clear_search">Hapus pencarian</string>
+    <string name="cd_favorite_route">Simpan rute favorit</string>
+    <string name="cd_remove_favorite">Hapus rute favorit</string>
+    <string name="cd_hero_banner">Ilustrasi kereta KRL Commuter Line di jalur layang Jakarta</string>
+    <string name="cd_close_sheet">Tutup</string>
+    <string name="cd_back">Kembali</string>
+    <string name="cd_pin_widget">Pasang widget ke layar utama</string>
+    <string name="cd_train_icon">Ikon kereta KRL</string>
+    <string name="attribution_text">Data jadwal &amp; rute: Commute Data Platform (data.commute.shiorilabs.id) · Lisensi ODbL 1.0</string>
+</resources>
